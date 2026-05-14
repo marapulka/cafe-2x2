@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>2x2 | Кофе и уют</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="navbar">
+    <div class="nav-container">
+        <div class="logo"><a href="#">2<span>x</span>2</a></div>
+        <div class="nav-links">
+            <a href="#home" data-scroll>Главная</a>
+            <a href="#about" data-scroll>О нас</a>
+            <a href="#menu" data-scroll>Меню</a>
+            <a href="#contact" data-scroll>Контакты</a>
+            <div class="cart-icon" id="cartIcon">
+                <i class="fas fa-shopping-basket"></i>
+                <span class="cart-count" id="cartCount">0</span>
+            </div>
+        </div>
+    </div>
+</header>
+<main>
+    <section id="home" class="hero">
+        <div class="container hero-content">
+            <h1>Кафе <span class="highlight">2x2</span></h1>
+            <p>Двойная порция вкуса и тепла. Уютная атмосфера, авторский кофе и свежая выпечка каждый день.</p>
+            <a href="#menu" class="btn-primary" data-scroll>Смотреть меню</a>
+        </div>
+    </section>
+    <section id="about">
+        <div class="container">
+            <h2 class="section-title">О нас</h2>
+            <div class="about-grid">
+                <div class="about-text">
+                    <p><strong>«2x2»</strong> — это место, где каждая деталь создана для вашего комфорта. Название символизирует гармонию: два кофе, два десерта или просто две половинки идеального дня.</p>
+                    <p>Мы готовим кофе на профессиональном оборудовании, используем свежую обжарку и сезонные продукты. Наша выпечка — только ручная работа, а в меню вы найдёте любимые классические позиции и авторские десерты.</p>
+                    <div class="about-feature">
+                        <div class="feature-item"><i class="fas fa-mug-hot"></i> Ароматный кофе</div>
+                        <div class="feature-item"><i class="fas fa-wifi"></i> Бесплатный Wi-Fi</div>
+                        <div class="feature-item"><i class="fas fa-book-open"></i> Рабочие места</div>
+                    </div>
+                </div>
+                <div class="about-img">
+                    <img src="https://i.pinimg.com/originals/2c/69/d2/2c69d281a95d0e57c648d6776f6653ae.png?nii=t" alt="Атмосфера кафе 2x2">
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="menu" style="background-color: #fef7ef;">
+        <div class="container">
+            <h2 class="section-title">Наше меню</h2>
+            <div class="menu-grid" id="menuGrid">
+                <div class="menu-card" data-name="Эспрессо" data-price="220"><div class="menu-img"><img src="https://i.pinimg.com/736x/47/01/e0/4701e02e9f253acc91a3e91c3f1a34ea.jpg" alt="Эспрессо"></div><div class="menu-info"><h3>Эспрессо</h3><div class="menu-desc">Бодрящий, насыщенный, с идеальной крема.</div><div class="price-order"><span class="price">220 ₽</span><button class="order-btn">Заказать</button></div></div></div>
+                <div class="menu-card" data-name="Капучино" data-price="290"><div class="menu-img"><img src="https://i.pinimg.com/736x/3e/9c/f6/3e9cf692536b788679323c1d5bd04028.jpg" alt="Капучино"></div><div class="menu-info"><h3>Капучино</h3><div class="menu-desc">Нежный кофе с воздушной молочной пеной.</div><div class="price-order"><span class="price">290 ₽</span><button class="order-btn">Заказать</button></div></div></div>
+                <div class="menu-card" data-name="Латте" data-price="320"><div class="menu-img"><img src="https://i.pinimg.com/1200x/62/27/38/622738c37cafbff3bb7710c416212549.jpg" alt="Латте"></div><div class="menu-info"><h3>Латте</h3><div class="menu-desc">Шелковистый, сливочный, с мягким кофейным оттенком.</div><div class="price-order"><span class="price">320 ₽</span><button class="order-btn">Заказать</button></div></div></div>
+                <div class="menu-card" data-name="Круассан" data-price="180"><div class="menu-img"><img src="https://i.pinimg.com/736x/1f/f2/62/1ff262c82ec4a567839db46ceef900bc.jpg" alt="Круассан"></div><div class="menu-info"><h3>Круассан</h3><div class="menu-desc">Хрустящая слоёная выпечка с маслом.</div><div class="price-order"><span class="price">180 ₽</span><button class="order-btn">Заказать</button></div></div></div>
+                <div class="menu-card" data-name="Сэндвич с курицей" data-price="390"><div class="menu-img"><img src="https://avatars.mds.yandex.net/get-sprav-products/9495815/2a0000018aa44a4db624b13fb826b59c55ba/XXL" alt="Сэндвич"></div><div class="menu-info"><h3>Сэндвич с курицей</h3><div class="menu-desc">Свежий хлеб, куриная грудка, томаты, огурец, соус Цезарь.</div><div class="price-order"><span class="price">390 ₽</span><button class="order-btn">Заказать</button></div></div></div>
+                <div class="menu-card" data-name="Чизкейк" data-price="310"><div class="menu-img"><img src="https://i.pinimg.com/1200x/de/a0/1a/dea01a87b4e0389b06ea43a19e6af30c.jpg" alt="Чизкейк"></div><div class="menu-info"><h3>Чизкейк</h3><div class="menu-desc">Нежнейший творожный десерт с ягодами.</div><div class="price-order"><span class="price">310 ₽</span><button class="order-btn">Заказать</button></div></div></div>
+            </div>
+            <div class="full-menu-wrapper">
+                <button class="btn-primary" id="fullMenuBtn" style="background-color:#a56830;">Смотреть полное меню</button>
+            </div>
+        </div>
+    </section>
+    <section id="contact">
+        <div class="container">
+            <h2 class="section-title">Визит и связь</h2>
+            <div class="contact-wrapper">
+                <div class="contact-info"><h3><i class="fas fa-location-dot"></i> 2x2 на карте</h3><div class="info-detail"><div><i class="fas fa-map-pin"></i> Нижний Новгород, ул. Пушкина, 10</div><div><i class="fas fa-phone-alt"></i> +7 (904) 911-65-45</div><div><i class="fas fa-envelope"></i> hello@2x2cafe.ru</div></div><div class="social-links"><a href="#"><i class="fab fa-instagram"></i></a><a href="#"><i class="fab fa-vk"></i></a><a href="#"><i class="fab fa-telegram"></i></a></div></div>
+                <div class="hours"><h3><i class="far fa-clock"></i> Часы работы</h3><div class="hours-table"><div class="hours-row"><span class="day">ПН — ПТ</span><span>08:00 – 22:00</span></div><div class="hours-row"><span class="day">СБ — ВС</span><span>09:00 – 23:00</span></div><div class="hours-row"><span class="day">Кофе с собой</span><span>ежедневно</span></div><div class="hours-row"><span class="day">Бронирование столов</span><span>до 21:00</span></div></div></div>
+            </div>
+            <div class="contact-form"><h3>Оставить отзыв или вопрос</h3><form id="cafeForm"><div class="form-group"><input type="text" id="name" placeholder="Ваше имя" required></div><div class="form-group"><input type="email" id="email" placeholder="Email" required></div><div class="form-group"><textarea rows="3" placeholder="Сообщение / пожелание..." id="message" required></textarea></div><button type="submit" class="btn-submit">Отправить <i class="fas fa-paper-plane"></i></button></form></div>
+        </div>
+    </section>
+</main>
+<footer><div class="container"><p>© 2026 Кафе 2x2 — двойная радость в каждой чашке</p><p style="font-size: 0.85rem; margin-top: 12px;"><i class="fas fa-heart" style="color: #c27e46;"></i> Ваше любимое место в центре Нижнего Новгорода</p></div></footer>
+
+<div id="cartModal" class="modal">
+    <div class="modal-content cart-modal-content">
+        <div class="modal-header"><h2>Корзина</h2><button class="close-modal" id="closeCartBtn">&times;</button></div>
+        <ul id="cartItemsList" class="cart-items-list"></ul>
+        <div class="cart-summary"><span>Итого:</span><span id="cartTotalPrice">0 ₽</span></div>
+        <div class="phone-field">
+            <input type="tel" id="customerPhone" placeholder="Ваш телефон для связи *" required>
+        </div>
+        <div class="cart-buttons" style="display: flex; gap: 16px; justify-content: flex-end;">
+            <button id="clearCartBtn" class="btn-primary" style="background:#c2aa92;">Очистить</button>
+            <button id="checkoutBtn" class="btn-primary">Оформить заказ</button>
+        </div>
+    </div>
+</div>
+
+<div id="fullMenuModal" class="modal">
+    <div class="modal-content">
+        <div class="modal-header"><h2>Полное меню (26 позиций)</h2><button class="close-modal" id="closeFullMenuBtn">&times;</button></div>
+        <div id="fullMenuList" class="full-menu-grid"></div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
